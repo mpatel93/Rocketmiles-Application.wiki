@@ -76,7 +76,7 @@ Ideally the test cases written in Stage 1 should be converted into integration a
 
 ### In regards to your question, “How you’d approach UI Testing vs API Testing?”
 
-I would treat both of these as two different sides of the testing spectrum as show by idea that I would build out a separate automation suite for each case. API Testing should handle more data and endpoint related testing. For example, when my header contains the following in a Get request I am expected this data to be retrieved with these fields and this type of json format. As well as when I hit this endpoint I shouldn’t receive a 401 unauthorized error. UI Testing will cover more test scenarios around how data is displayed to the user. For example is the data readable, did data get displayed, can user navigate through the data and site.
+I would treat both of these as two different sides of the testing spectrum as show by idea that I would build out a separate automation suite for each case. API Testing should handle more data and endpoint related testing. For example, when my header contains the following in a Get request I am expected this data to be retrieved with these fields and this type of json format. As well as when I hit this endpoint I shouldn’t receive a 401 unauthorized error. UI Testing will cover more test scenarios around how data is displayed to the user. For example is the data readable, did data get displayed, can user navigate through the data and site.  Our Automation frameworks should also be smart enough to fetch the data from the API's Rocketmiles uses and validate if the informations displayed in UI is accurate.
 
 
  
