@@ -17,7 +17,7 @@ Overview:
 * Stage 8: Performance/Load Testing
 * Stage 9: Security Testing 
 * Stage 10: Defects/Bugs resolved
-* Stage 11: Update Testing
+* Stage 11: Deployment/Update Testing
 * Stage 12: Beta Testing
 * Stage 13: Go live smoke Testing  
 * Stage 14: Regression and test metrics/results
@@ -163,7 +163,7 @@ For example:
 
 At this point we should verify all bugs and defects found have been resolved and fixed. In most cases big bug fixes are most likely found and fixed on the go. However, there is always a few lingering bugs that are left to fix towards the end of development as these bugs usually had little to no impact to the solution building or causing any blockers to development
 
-## Stage 11: Update Testing
+## Stage 11: Deployment/Update Testing
 
 Now we want to make sure that even if we deployed a new version of Rocketmiles with some new features possibly that the build gets updated and code base is updated. Ideally here we want to make sure that after Rocketmiles goes live we are able to make updates and enhancements without any repercussions.
 
