@@ -28,11 +28,11 @@ Overview:
 
 One of the first stages of SDLC is planning. At this stage the requirements are gathered and the full project scope is shared by the business and leads. As a quality engineer, at this stage it’s my job to fully understand the requirements and expectations of the product itself (in this case Rocket Miles). I need to understand all the tech and systems behind rocketmiles and user/client facing as well. 
 
-Step 1: Understand both backend and user facing of Rocketmiles product.
-Step 2: Convert business requirements into test cases for future use.
-Step 3: Convert technical requirements into test cases for future use.
-Step 4: Verify test cases are valid with business and tech folks.
-Step 5: Create a Game Plan for testing Rocketmiles (Essentially what this is).
+* Step 1: Understand both backend and user facing of Rocketmiles product.
+* Step 2: Convert business requirements into test cases for future use.
+* Step 3: Convert technical requirements into test cases for future use.
+* Step 4: Verify test cases are valid with business and tech folks.
+* Step 5: Create a Game Plan for testing Rocketmiles (Essentially what this is).
   
 
 
